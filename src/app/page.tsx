@@ -5,6 +5,12 @@ export default function LandingPage() {
       <nav className="w-full px-6 py-4">
         <div className="max-w-5xl mx-auto flex items-center justify-between">
           <span className="text-xl font-bold text-clay-700">Kitchen Land</span>
+          <a
+            href="https://app.kitchen.land"
+            className="text-sm font-medium text-clay-600 hover:text-clay-800 transition-colors"
+          >
+            Open the app →
+          </a>
         </div>
       </nav>
 
@@ -23,6 +29,14 @@ export default function LandingPage() {
             collected, prioritizes what&apos;s about to expire, and generates the
             shopping lists you need to make the meals you want to eat.
           </p>
+          <div className="pt-2">
+            <a
+              href="https://app.kitchen.land"
+              className="inline-block bg-clay-600 hover:bg-clay-700 text-cream-100 px-6 py-3 rounded-lg font-medium transition-colors"
+            >
+              Try the prototype
+            </a>
+          </div>
         </div>
       </section>
 
@@ -81,12 +95,18 @@ export default function LandingPage() {
 
       {/* Bottom CTA */}
       <section className="px-6 py-20 bg-clay-700">
-        <div className="max-w-xl mx-auto text-center">
+        <div className="max-w-xl mx-auto text-center space-y-6">
           <h2 className="text-3xl font-bold text-cream-100">
             Stop planning around recipes.
             <br />
             Start planning around your kitchen.
           </h2>
+          <a
+            href="https://app.kitchen.land"
+            className="inline-block bg-cream-100 hover:bg-cream-200 text-clay-700 px-6 py-3 rounded-lg font-medium transition-colors"
+          >
+            Try the prototype
+          </a>
         </div>
       </section>
 
