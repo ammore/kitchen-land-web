@@ -17,9 +17,6 @@ export default function LandingPage() {
       {/* Hero */}
       <section className="flex-1 flex items-center justify-center px-6 py-20">
         <div className="max-w-2xl text-center space-y-8">
-          <div className="inline-block bg-clay-100 text-clay-600 text-sm font-medium px-3 py-1 rounded-full">
-            Coming soon
-          </div>
           <h1 className="text-5xl sm:text-6xl font-bold text-umber-900 leading-tight tracking-tight">
             Meal planning that starts with
             <span className="text-clay-500"> what you already have</span>
