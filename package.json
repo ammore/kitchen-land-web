@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "deploy": "npm run build && aws s3 sync out s3://ammore-site-kitchen-land-473320741315 --delete --profile personal && aws cloudfront create-invalidation --distribution-id EK6BLEQ6O6K3I --paths '/*' --profile personal"
   },
   "dependencies": {
     "next": "14.2.3",
